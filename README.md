@@ -1,5 +1,7 @@
 # 🚀 Cyber Rush: Overdrive
 
+*Three-lane sci-fi action runner with boss battles and RPG-style ship progression, in a single HTML file.*
+
 > Arcade action-runner spaziale con sistema di potenziamento RPG, sviluppato in un singolo file HTML e ottimizzato per dispositivi mobile.
 
 [![Gioca Ora](https://img.shields.io/badge/GIOCA%20ORA-Live%20su%20GitHub%20Pages-success?style=for-the-badge&logo=github)](https://davide-raimondi.github.io/cyber-rush/)
@@ -38,3 +40,7 @@ Sviluppato da **Davide Raimondi**.
 - **GitHub**: [@davide-raimondi](https://github.com/davide-raimondi)
 - **Instagram**: [@davide.raimondi94](https://www.instagram.com/davide.raimondi94)
 -
+
+---
+
+© 2026 Davide Raimondi. Tutti i diritti riservati.
