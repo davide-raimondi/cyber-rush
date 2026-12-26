@@ -28,7 +28,7 @@ Gioca subito online dal tuo browser mobile o desktop:
 ### Esecuzione in Locale
 1. Clona il repository:
 ```bash
-git clone [https://github.com/davide-raimondi/cyber-rush.git](https://github.com/davide-raimondi/cyber-rush.git)
+git clone https://github.com/davide-raimondi/cyber-rush.git
 ```
 2. Apri il file `index.html` in qualsiasi browser moderno.
 
@@ -37,4 +37,4 @@ git clone [https://github.com/davide-raimondi/cyber-rush.git](https://github.com
 Sviluppato da **Davide Raimondi**.
 - **GitHub**: [@davide-raimondi](https://github.com/davide-raimondi)
 - **Instagram**: [@davide.raimondi94](https://www.instagram.com/davide.raimondi94)
-- 
+-
