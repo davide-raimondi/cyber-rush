@@ -2,6 +2,11 @@
 
 *Three-lane sci-fi action runner with boss battles and RPG-style ship progression, in a single HTML file.*
 
+
+<p align="center">
+  <img src="https://image.thum.io/get/width/540/https://davide-raimondi.github.io/cyber-rush/" alt="Schermata di cyber-rush" width="320" />
+</p>
+
 > Arcade action-runner spaziale con sistema di potenziamento RPG, sviluppato in un singolo file HTML e ottimizzato per dispositivi mobile.
 
 [![Gioca Ora](https://img.shields.io/badge/GIOCA%20ORA-Live%20su%20GitHub%20Pages-success?style=for-the-badge&logo=github)](https://davide-raimondi.github.io/cyber-rush/)
